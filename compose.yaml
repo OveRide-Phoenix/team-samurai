@@ -16,7 +16,7 @@ services:
       timeout: 5s
       retries: 10
   redis:
-    image: public.ecr.aws/docker/library/redis@sha256:9d317178eceac8454a2284a9e6df2466b93c745529947f0cd42a0fa9609d7005
+    image: public.ecr.aws/docker/library/redis@sha256:0bcd6f821eb9c2f05eb90b2442f3dde12785a76d006f57b1c524a2ced486ff96
     command: ["redis-server", "--appendonly", "yes"]
     ports:
       - "127.0.0.1:${REDIS_PORT:-16379}:6379"
